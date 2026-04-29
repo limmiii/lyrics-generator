@@ -1,0 +1,5 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: #f5f3ee; color: #2c2b28; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+::selection { background: #1a6b4f; color: #fff; }
+input:focus, textarea:focus { outline: none; }
+button { font-family: inherit; }
